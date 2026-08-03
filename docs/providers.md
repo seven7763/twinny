@@ -124,3 +124,14 @@ Chat functionality has not been successful on Linux with Oobabooga:
 - **Port:** `5000`
 - **Path:** `/v1/chat/completions`
 - **Model Name:** `CodeLlama-7B-GGUF`
+
+### OpenAI-compatible multi-model gateways
+
+The same OpenAI-compatible client pattern works with multi-model gateways when you are not self-hosting — for example [DaoXE](https://daoxe.com/?utm_source=github&utm_medium=organic&utm_campaign=twinny&utm_content=openai_base_url) at `https://api.daoxe.com/v1`.
+
+#### Chat Configuration
+
+- **Hostname:** `api.daoxe.com` (or your gateway host)
+- **Port:** `443` (HTTPS)
+- **Path:** `/v1/chat/completions`
+- **Model Name:** any model your gateway exposes
